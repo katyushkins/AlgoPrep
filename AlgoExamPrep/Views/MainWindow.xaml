@@ -1,0 +1,26 @@
+<Window x:Class="AlgoExamPrep.Views.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Подготовка к экзамену"
+        Height="620" Width="960" WindowStartupLocation="CenterScreen"
+        Background="{StaticResource BgBrush}">
+    <Grid Margin="28">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel>
+            <TextBlock Text="Основы алгоритмизации и программирования" FontSize="30" FontWeight="Bold" Foreground="{StaticResource TextBrush}"/>
+            <TextBlock Text="Сначала прочитай лекцию, потом закрепи тему упражнениями." FontSize="15" Foreground="{StaticResource MutedBrush}" Margin="0,8,0,0"/>
+        </StackPanel>
+
+        <Border Grid.Row="1" Style="{StaticResource Card}" Margin="0,24,0,0">
+            <StackPanel>
+                <TextBlock Text="Лекции" FontSize="22" FontWeight="SemiBold" Foreground="{StaticResource TextBrush}"/>
+                <TextBlock Text="Выбери тему, открой лекцию, отметь её как пройденную и переходи к упражнениям." Margin="0,8,0,18" Foreground="{StaticResource MutedBrush}" TextWrapping="Wrap"/>
+                <WrapPanel x:Name="TopicsPanel"/>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>

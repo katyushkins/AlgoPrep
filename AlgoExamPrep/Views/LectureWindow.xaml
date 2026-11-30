@@ -1,0 +1,36 @@
+<Window x:Class="AlgoExamPrep.Views.LectureWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Лекция" Height="760" Width="1040" WindowStartupLocation="CenterScreen"
+        Background="{StaticResource BgBrush}">
+    <Grid Margin="24">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <Border Style="{StaticResource Card}">
+            <StackPanel>
+                <TextBlock x:Name="TitleText" FontSize="28" FontWeight="Bold" Foreground="{StaticResource TextBrush}" TextWrapping="Wrap"/>
+                <TextBlock x:Name="StatusText" Margin="0,8,0,0" Foreground="{StaticResource MutedBrush}" FontSize="14"/>
+            </StackPanel>
+        </Border>
+
+        <Border Grid.Row="1" Style="{StaticResource Card}" Margin="0,14,0,0">
+            <ScrollViewer VerticalScrollBarVisibility="Auto">
+                <TextBox x:Name="LectureBox" IsReadOnly="True" TextWrapping="Wrap" BorderThickness="0" Background="Transparent"
+                         Foreground="{StaticResource TextBrush}" FontSize="15" FontFamily="Segoe UI" AcceptsReturn="True"
+                         VerticalScrollBarVisibility="Hidden" IsReadOnlyCaretVisible="False"/>
+            </ScrollViewer>
+        </Border>
+
+        <DockPanel Grid.Row="2" Margin="0,14,0,0">
+            <StackPanel Orientation="Horizontal" DockPanel.Dock="Left">
+                <Button Content="На главную" Click="Home_Click" Style="{StaticResource SecondaryButton}"/>
+                <Button x:Name="MarkDoneButton" Content="Лекция пройдена" Click="MarkDone_Click" Style="{StaticResource SecondaryButton}"/>
+            </StackPanel>
+            <Button x:Name="PracticeButton" Content="Пройти упражнения по этой теме" Click="Practice_Click" HorizontalAlignment="Right" IsEnabled="False"/>
+        </DockPanel>
+    </Grid>
+</Window>

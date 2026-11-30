@@ -1,0 +1,17 @@
+C:\Users\Владыка\Documents\Проект по умолчанию\AlgoExamPrep\AlgoExamPrep\bin\Debug\AlgoExamPrep.exe.config
+C:\Users\Владыка\Documents\Проект по умолчанию\AlgoExamPrep\AlgoExamPrep\bin\Debug\AlgoExamPrep.exe
+C:\Users\Владыка\Documents\Проект по умолчанию\AlgoExamPrep\AlgoExamPrep\bin\Debug\AlgoExamPrep.pdb
+C:\Users\Владыка\Documents\Проект по умолчанию\AlgoExamPrep\AlgoExamPrep\obj\Debug\AlgoExamPrep.csproj.AssemblyReference.cache
+C:\Users\Владыка\Documents\Проект по умолчанию\AlgoExamPrep\AlgoExamPrep\obj\Debug\Views\MainWindow.baml
+C:\Users\Владыка\Documents\Проект по умолчанию\AlgoExamPrep\AlgoExamPrep\obj\Debug\Views\QuizWindow.baml
+C:\Users\Владыка\Documents\Проект по умолчанию\AlgoExamPrep\AlgoExamPrep\obj\Debug\App.baml
+C:\Users\Владыка\Documents\Проект по умолчанию\AlgoExamPrep\AlgoExamPrep\obj\Debug\Views\MainWindow.g.cs
+C:\Users\Владыка\Documents\Проект по умолчанию\AlgoExamPrep\AlgoExamPrep\obj\Debug\Views\QuizWindow.g.cs
+C:\Users\Владыка\Documents\Проект по умолчанию\AlgoExamPrep\AlgoExamPrep\obj\Debug\App.g.cs
+C:\Users\Владыка\Documents\Проект по умолчанию\AlgoExamPrep\AlgoExamPrep\obj\Debug\AlgoExamPrep_MarkupCompile.cache
+C:\Users\Владыка\Documents\Проект по умолчанию\AlgoExamPrep\AlgoExamPrep\obj\Debug\AlgoExamPrep.g.resources
+C:\Users\Владыка\Documents\Проект по умолчанию\AlgoExamPrep\AlgoExamPrep\obj\Debug\AlgoExamPrep.csproj.CoreCompileInputs.cache
+C:\Users\Владыка\Documents\Проект по умолчанию\AlgoExamPrep\AlgoExamPrep\obj\Debug\AlgoExamPrep.exe
+C:\Users\Владыка\Documents\Проект по умолчанию\AlgoExamPrep\AlgoExamPrep\obj\Debug\AlgoExamPrep.pdb
+C:\Users\Владыка\Documents\Проект по умолчанию\AlgoExamPrep\AlgoExamPrep\obj\Debug\Views\LectureWindow.baml
+C:\Users\Владыка\Documents\Проект по умолчанию\AlgoExamPrep\AlgoExamPrep\obj\Debug\Views\LectureWindow.g.cs
